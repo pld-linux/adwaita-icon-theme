@@ -1,12 +1,12 @@
 Summary:	Adwaita icon theme for GNOME environment
 Summary(pl.UTF-8):	Motyw ikon Adwaita dla środowiska GNOME
 Name:		adwaita-icon-theme
-Version:	48.1
+Version:	50.0
 Release:	1
 License:	LGPL v3 or CC-BY-SA v3.0
 Group:		Themes
-Source0:	https://download.gnome.org/sources/adwaita-icon-theme/48/%{name}-%{version}.tar.xz
-# Source0-md5:	a3923f90a1885cfc1d5b0626762ec0b7
+Source0:	https://download.gnome.org/sources/adwaita-icon-theme/50/%{name}-%{version}.tar.xz
+# Source0-md5:	a03d8d68377a88fcf06e090ba6a6ec2f
 URL:		https://www.gnome.org/
 BuildRequires:	gtk-update-icon-cache
 BuildRequires:	meson >= 0.64.0
@@ -21,10 +21,12 @@ BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
-Adwaita icon theme for GNOME environment.
+Adwaita icon theme for GNOME environment - private UI icon set for
+GNOME core apps.
 
 %description -l pl.UTF-8
-Motyw ikon Adwaita dla środowiska GNOME.
+Motyw ikon Adwaita dla środowiska GNOME - prywatny zestaw ikon
+interfejsu użytkownika podstawowych aplikacji GNOME.
 
 %prep
 %setup -q
@@ -54,7 +56,7 @@ fi
 
 %files
 %defattr(644,root,root,755)
-%doc AUTHORS COPYING NEWS
+%doc AUTHORS COPYING MAINTAINERS NEWS README.md
 %dir %{_iconsdir}/Adwaita
 %{_iconsdir}/Adwaita/index.theme
 %{_iconsdir}/Adwaita/16x16
